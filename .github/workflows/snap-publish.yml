@@ -116,6 +116,9 @@ jobs:
           sed -i "s/^version:.*/version: \"${VERSION}\"/" snapcraft.yaml
           grep "^version:" snapcraft.yaml
 
+      - name: Refresh APT package index
+        run: sudo apt-get update
+
       - name: Build snap
         id: build
         uses: snapcore/action-build@v1

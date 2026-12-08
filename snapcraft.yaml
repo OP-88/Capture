@@ -1,7 +1,7 @@
 name: capture
 title: Capture
 base: core22
-version: "2.0.5"
+version: "2.0.6"
 summary: Local-first screenshot enhancement and library tool
 description: |
   Capture is a forensic-grade desktop application for security professionals
